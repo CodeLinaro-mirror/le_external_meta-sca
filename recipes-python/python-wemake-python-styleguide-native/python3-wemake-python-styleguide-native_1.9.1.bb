@@ -35,8 +35,8 @@ DEPENDS += "\
 
 PYPI_PACKAGE = "wemake-python-styleguide"
 
-SRC_URI[md5sum] = "c053e7b5cc0ca5d8db0ad30bd5f92969"
-SRC_URI[sha256sum] = "42d474e9d248f12f28f39b64ec37173e98010626ef2a13ef7f66236550c2f82e"
+SRC_URI[md5sum] = "56f1d9881d6071a88a943deb78c7b88f"
+SRC_URI[sha256sum] = "570cc75d235aef7380a0bc3c7dc9e91204626e8a6fba4f3258e839fe55c5b294"
 
 inherit pypi
 inherit pypi-old
