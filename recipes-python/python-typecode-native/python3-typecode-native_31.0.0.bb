@@ -19,8 +19,8 @@ DEPENDS += "\
 
 PYPI_PACKAGE = "typecode"
 
-SRC_URI[md5sum] = "e26ea3ec908c08d8ac780eb3588990ed"
-SRC_URI[sha256sum] = "42b9477d7d05ba5668768dae46c2d2700d503b6e3791d2cd8003b5d10d0ea330"
+SRC_URI[md5sum] = "e35a178b9a7754ad99bb716cb1b00a5a"
+SRC_URI[sha256sum] = "88a17a04ee3ae8b6c1f7e754de797e2b801ff080436c2a33342f98a2dcdc2316"
 
 inherit pypi
 inherit python_setuptools_build_meta
