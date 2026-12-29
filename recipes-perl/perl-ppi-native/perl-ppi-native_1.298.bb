@@ -14,8 +14,8 @@ DEPENDS += "\
 
 SRC_URI = "https://cpan.metacpan.org/authors/id/M/MI/MITHALDU/PPI-${PV}.tar.gz"
 
-SRC_URI[md5sum] = "0713d4677fb9f8b9a93a9d6b75bb5615"
-SRC_URI[sha256sum] = "74ac10bf66443ea813fb37d2ff5219c4d8e685379272d6699c812a39d91f3c1d"
+SRC_URI[md5sum] = "d0b4376ef6ef5244c41273b7964d0ec2"
+SRC_URI[sha256sum] = "68512f58e023a3c130c377c364453cdbb875a51813f09ccd0139d462943f8ad7"
 
 UNPACKDIR ??= "${WORKDIR}/sources"
 S = "${UNPACKDIR}/PPI-${PV}"
