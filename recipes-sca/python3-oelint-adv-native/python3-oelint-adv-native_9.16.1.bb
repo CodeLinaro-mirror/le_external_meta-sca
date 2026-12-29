@@ -17,7 +17,7 @@ DEPENDS += "\
     python3-urllib3-native \
 "
 
-SRC_URI[sha256sum] = "a694f8797c4bfee08e21aa82882f7488ae414873f389e6e57416b154f177d522"
+SRC_URI[sha256sum] = "0dcd5864ed975a482a7b821d20606087eb097cf88786fea31d472d6a22c365df"
 
 PYPI_PACKAGE = "oelint-adv"
 
