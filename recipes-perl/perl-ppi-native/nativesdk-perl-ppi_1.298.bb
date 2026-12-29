@@ -8,6 +8,7 @@ LIC_FILES_CHKSUM = "file://README;beginline=21;md5=d41d8cd98f00b204e9800998ecf84
 DEPENDS += "\
     nativesdk-perl-clone \
     nativesdk-perl-io-string \
+    nativesdk-perl-params-someutil \
     nativesdk-perl-params-util \
     nativesdk-perl-task-weaken \
 "
@@ -27,6 +28,7 @@ inherit_defer nativesdk
 RDEPENDS:${PN}:class-nativesdk += "\
     nativesdk-perl-clone \
     nativesdk-perl-io-string \
+    nativesdk-perl-params-someutil \
     nativesdk-perl-params-util \
     nativesdk-perl-task-weaken \
 "

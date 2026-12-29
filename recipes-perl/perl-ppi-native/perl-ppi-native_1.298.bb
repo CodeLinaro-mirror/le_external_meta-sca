@@ -6,11 +6,12 @@ LICENSE = "Artistic-1.0 AND GPL-2.0-only"
 LIC_FILES_CHKSUM = "file://README;beginline=21;md5=d41d8cd98f00b204e9800998ecf8427e"
 
 DEPENDS += "\
-            perl-clone-native \
-            perl-io-string-native \
-            perl-params-util-native \
-            perl-task-weaken-native \
-           "
+    perl-clone-native \
+    perl-io-string-native \
+    perl-params-someutil-native \
+    perl-params-util-native \
+    perl-task-weaken-native \
+"
 
 SRC_URI = "https://cpan.metacpan.org/authors/id/M/MI/MITHALDU/PPI-${PV}.tar.gz"
 
@@ -27,6 +28,7 @@ inherit_defer native
 RDEPENDS:${PN}:class-nativesdk += "\
     nativesdk-perl-clone \
     nativesdk-perl-io-string \
+    nativesdk-perl-params-someutil \
     nativesdk-perl-params-util \
     nativesdk-perl-task-weaken \
 "
