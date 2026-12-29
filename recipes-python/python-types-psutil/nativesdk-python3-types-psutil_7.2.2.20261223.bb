@@ -6,7 +6,7 @@ LIC_FILES_CHKSUM = "file://${COMMON_LICENSE_DIR}/${LICENSE};md5=89aea4e17d99a7ca
 
 DEFAULT_PREFERENCE = "${SCA_DEFAULT_PREFERENCE}"
 
-SRC_URI[sha256sum] = "a65f97235ac33751c85cee0c5679f6aa4e70fb874b2913f6ded27e44a8b0c6b7"
+SRC_URI[sha256sum] = "c6b3dedeaf7ec401db8cf2a2965f5dd2e295dd205fd931f3448263af453cac8b"
 
 inherit pypi
 inherit python_setuptools_build_meta
