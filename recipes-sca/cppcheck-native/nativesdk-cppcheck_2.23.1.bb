@@ -14,13 +14,13 @@ LIC_FILES_CHKSUM = "\
 SRC_URI = "\
     git://github.com/danmar/cppcheck.git;protocol=https;nobranch=1 \
 "
-SRCREV = "a436ca35ed1887bee789765122b65ed2d7a7e045"
+SRCREV = "b2fa303dfc82a80cb8a019a04165c41e0c3a72c1"
 
 inherit pkgconfig
 inherit sca-description
-inherit_defer native
+inherit_defer nativesdk
 
-LIBZ3 = "z3-native"
+LIBZ3 = "nativesdk-z3"
 
 PACKAGECONFIG ??= "z3"
 PACKAGECONFIG[z3] = "USE_Z3=yes,,${LIBZ3}"
