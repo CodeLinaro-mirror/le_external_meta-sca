@@ -16,8 +16,8 @@ DEPENDS += "\
             python3-tomlkit-native \
             "
 
-SRC_URI[md5sum] = "147bc7af4d803aef945c79b6f46a60b1"
-SRC_URI[sha256sum] = "6549f5534b6236aaa0848657a049b1a87cf95613f2bc7927aeb8301f744307d2"
+SRC_URI[md5sum] = "7aa8013ee1be733cbdcf52bb14f1f2e3"
+SRC_URI[sha256sum] = "a3ef6a6e0d8028dcc89ca7226e4e52dafd3d1c9fd713142be9e8aeaa1e54bd0f"
 
 PYPI_PACKAGE = "pylint"
 
