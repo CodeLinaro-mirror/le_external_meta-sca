@@ -56,6 +56,8 @@ def do_sca_pkgqaenc_hashdog(d):
                 _excludes.update((d.getVarFlag(k, "vardepsexclude") or "").split())
             for _k, _v in res.items():
                 _hit = _k in _glob_culprits
+                if isinstance(_v, bool):
+                    continue
                 if (_v or "").startswith("/") and os.path.exists(d.getVar(_k)):
                     _hit |= True
                 if _hit and _k not in _excludes:
