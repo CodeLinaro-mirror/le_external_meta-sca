@@ -14,7 +14,7 @@ DEPENDS += "\
 
 PYPI_PACKAGE = "flake8_rst_docstrings"
 
-SRC_URI[sha256sum] = "a885cccfac9ff9b1e6d062ac0f8ba79a63fd0cf0fdcf220a5e3d7e6378acc7d0"
+SRC_URI[sha256sum] = "db625cb5bb0b11f9392916d8548874ff7efa41e3e9dd80fd272df6610b499f48"
 
 inherit pypi
 inherit python_setuptools_build_meta
