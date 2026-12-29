@@ -8,13 +8,14 @@ LICENSE = "BSD-2-Clause"
 LIC_FILES_CHKSUM = "file://LICENSE;md5=e926c89aceef6c1a4247d5df08f94533"
 
 DEPENDS += "\
-            python3-anytree-native \
-            python3-argcomplete-native \
-            python3-colorama-native \
-            python3-oelint-data-native \
-            python3-oelint-parser-native \
-            python3-urllib3-native \
-            "
+    ca-certificates-native \
+    python3-anytree-native \
+    python3-argcomplete-native \
+    python3-colorama-native \
+    python3-oelint-data-native \
+    python3-oelint-parser-native \
+    python3-urllib3-native \
+"
 
 SRC_URI[sha256sum] = "a694f8797c4bfee08e21aa82882f7488ae414873f389e6e57416b154f177d522"
 
@@ -25,5 +26,9 @@ inherit python_setuptools_build_meta
 inherit pypi
 inherit pypi-old
 inherit_defer native
+
+do_install:append() {
+    create_wrapper ${D}${bindir}/oelint-adv SSL_CERT_FILE=${STAGING_ETCDIR_NATIVE}/ssl/certs/ca-certificates.crt
+}
 
 SCA_TOOL_DESCRIPTION = "oelint"
