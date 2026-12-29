@@ -12,7 +12,7 @@ DEPENDS += "\
 
 PYPI_PACKAGE = "python-gitlab"
 
-SRC_URI[sha256sum] = "e494d3b727cf6ca4a398e65b7122b867c769bbd2d0a2ae5dcbe3331511c58c82"
+SRC_URI[sha256sum] = "1042639bd1422bff8231472bfb708166ce4f7252bf7c78efe1e5f6033267bffa"
 
 inherit pypi
 inherit pypi-old
