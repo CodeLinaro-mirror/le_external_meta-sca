@@ -9,7 +9,7 @@ DEPENDS += "\
     python3-hatch-requirements-txt-native \
 "
 
-SRC_URI[sha256sum] = "518ac47b27a799a72b01377f21588e41550a59918c25a74fb55fc7d15fbb2434"
+SRC_URI[sha256sum] = "5c011fbd891cc6fdc47445fdc7cea56a0b0bd2c93bf68d8d0e6317bc1542e529"
 
 inherit pypi
 inherit pypi-old
