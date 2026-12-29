@@ -1,5 +1,5 @@
-SRC_URI += "https://proxy.golang.org/github.com/mattn/go-runewidth/@v/v0.0.32.zip;srcoutput=github.com/mattn/go-runewidth;srcinput=github.com/mattn/go-runewidth@v0.0.32;downloadfilename=github-com-mattn-go-runewidth-0.0.32.zip;name=github-com-mattn-go-runewidth"
-SRC_URI[github-com-mattn-go-runewidth.sha256sum] = "dde22668f0100747246d69a3c04acb5023de2c3e05defd720d8a1154ff8b667c"
+SRC_URI += "https://proxy.golang.org/github.com/mattn/go-runewidth/@v/v0.0.34.zip;srcoutput=github.com/mattn/go-runewidth;srcinput=github.com/mattn/go-runewidth@v0.0.34;downloadfilename=github-com-mattn-go-runewidth-0.0.34.zip;name=github-com-mattn-go-runewidth"
+SRC_URI[github-com-mattn-go-runewidth.sha256sum] = "eb93410443cbd90a795a72bbc325f3d4d36146fd145c3fc8ce45828b8f661f43"
 
 GOSRC_LICENSE += "\
     MIT \
