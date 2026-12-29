@@ -12,8 +12,8 @@ DEPENDS += "\
 
 PYPI_PACKAGE = "flake8-bugbear"
 
-SRC_URI[md5sum] = "5b1cf4a52edaa13cfb0c340f4ee31385"
-SRC_URI[sha256sum] = "df1a764570a3047deb99c6c1309679277815ef48d7c9dada7e04973e2b327a10"
+SRC_URI[md5sum] = "028f8b2561234f13b3b3e1cff94605f8"
+SRC_URI[sha256sum] = "ea6d1576fb42346809405b10fcdf5b98be78aad2030a4fcb8566e54f8008dcb3"
 
 inherit pypi
 inherit pypi-old
