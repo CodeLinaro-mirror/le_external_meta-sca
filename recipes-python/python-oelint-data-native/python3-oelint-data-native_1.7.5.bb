@@ -11,7 +11,7 @@ DEPENDS += "\
 
 PYPI_PACKAGE = "oelint-data"
 
-SRC_URI[sha256sum] = "c731a250e59c7ea3af34eea70c9474e8798cfba584dfe11698d2894038162a90"
+SRC_URI[sha256sum] = "6daecf4959ab75611206021dd77a143579f83cb2f88efbf9a31776d72d7596af"
 
 inherit pypi
 inherit pypi-old
