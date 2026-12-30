@@ -6,17 +6,16 @@ LICENSE = "LGPL-2.0-only"
 LIC_FILES_CHKSUM = "file://LICENSE;md5=a70cf540abf41acb644ac3b621b2fad1"
 
 DEPENDS += "\
-    python3-native \
-    python3-pylazy-object-proxy-native \
+    nativesdk-python3 \
+    nativesdk-python3-pylazy-object-proxy \
+    nativesdk-python3-typing-extensions \
+    nativesdk-python3-wrapt \
     python3-pytest-runner-native \
-    python3-typing-extensions-native \
-    python3-wrapt-native \
 "
 
 PYPI_PACKAGE = "astroid"
 
-SRC_URI[md5sum] = "7e04112588ad1495433c241cc2b09376"
-SRC_URI[sha256sum] = "d6c4a52bfcda4bbeb7359dead642b0248b90f7d9a07e690230bd86fefd6d37f1"
+SRC_URI[sha256sum] = "9766f4ee4294b678dc73455546fc9a6ee403d711629a7a324dd77d61fef12dbe"
 
 do_configure:prepend() {
     # remove the version pinning on build tools
@@ -28,7 +27,7 @@ do_configure:prepend() {
 
 inherit pypi
 inherit python_setuptools_build_meta
-inherit_defer native
+inherit_defer nativesdk
 
 RDEPENDS:${PN}:class-nativesdk += "\
     nativesdk-python3-core \
