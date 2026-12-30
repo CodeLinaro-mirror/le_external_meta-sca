@@ -35,4 +35,6 @@ SCA_SYSTEMDLINT_SYSTEMD_VERSION = "${@sca_systemd_version(d)}"
 
 addtask do_sca_systemdlint after do_install before do_sca_deploy
 
+do_sca_systemdlint[vardepsexclude] += "SCA_SYSTEMDLINT_SYSTEMD_VERSION"
+
 DEPENDS += "sca-recipe-systemdlint-rules-native"
