@@ -10,7 +10,7 @@ DEPENDS += "\
     nativesdk-python3-systemdunitparser \
 "
 
-SRC_URI[sha256sum] = "96b05fdc42db2f803fcd7661b5e8edd5d04022401bad1291321d72b3f63b6752"
+SRC_URI[sha256sum] = "512707785a49ec93c287399230846597b2c62e32699179aef059ed1d94f50620"
 
 inherit sca-description
 inherit pypi
